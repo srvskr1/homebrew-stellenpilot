@@ -3,8 +3,8 @@ class Stellenpilot < Formula
 
   desc "Local job search assistant for Germany that scores jobs against your CV"
   homepage "https://stellenpilot.dev"
-  url "https://files.pythonhosted.org/packages/bb/5f/fdd8abc84c025de0aa5fac4bf6739d167d3e0dceaa1d942219fa1989b7ff/stellenpilot-0.14.1.tar.gz"
-  sha256 "699ef9e4f969b9468a81fbcb48ab7340dde38ea69c4881e5cbc6054e0a4b12ae"
+  url "https://files.pythonhosted.org/packages/87/2b/4ae33c8e036fafdce2bcdebb730a47420c4b99f9cd9ca1fde8460701eb49/stellenpilot-1.0.0.tar.gz"
+  sha256 "9bfaba78245c7bd0ee3afd297e842e4ee2b0145957a0c7dff7be8e4a0f478318"
   license "MIT"
 
   depends_on "python@3.13"
@@ -15,13 +15,13 @@ class Stellenpilot < Formula
   # The resources below are refreshed by `brew update-python-resources stellenpilot`.
   # The bump workflow in srvskr1/stellenpilot runs that on every release.
   resource "lxml" do
-    url "https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz"
-    sha256 "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21"
+    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
+    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
   end
 
   resource "pypdf" do
-    url "https://files.pythonhosted.org/packages/60/d3/367aa9baefaededd3321cde46bbcb9f008bb51cef3a6b745608352a99534/pypdf-7.1.0.tar.gz"
-    sha256 "ca3fa902369e98a6d2cb7b56396de902b72ef9bb3c1e8706c1bfc7d8bd0cf0d7"
+    url "https://files.pythonhosted.org/packages/89/7b/5dff016bef001c3556c5fdd7645ec80251b78bb496b049d2ab9ec497b087/pypdf-7.2.0.tar.gz"
+    sha256 "b2c637b6f0be3def1f762fd8be20118736bafdffc75badab80db003d7a9ed110"
   end
 
   resource "python-docx" do
